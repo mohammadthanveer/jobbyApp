@@ -1,0 +1,41 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  height: 100vh;
+  background-color: #272727;
+  padding: 20px;
+  margin: 20px;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+  background-size: cover;
+}
+.home-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.home-heading {
+  font-family: 'Roboto';
+  font-size: 30px;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 10px;
+}
+.home-paragraph {
+  font-family: 'Roboto';
+  font-size: 15px;
+
+  color: #f8fafc;
+  margin: 10px;
+}
+.jobs-button {
+  height: 35px;
+  width: 110px;
+  background-color: #6366f1;
+  font-size: 15px;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+}

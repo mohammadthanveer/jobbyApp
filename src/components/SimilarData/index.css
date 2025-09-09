@@ -1,0 +1,111 @@
+.similar-list-item {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  height: 300px;
+  width: 250px;
+  background-color: #7e858e;
+  border-radius: 10px;
+  margin: 10px;
+}
+.job-list-item {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  margin: 5px;
+  background-color: #7e858e;
+  height: 350px;
+  width: 90%;
+  justify-content: flex-start;
+  border: none;
+  border-radius: 10px;
+}
+.first {
+  display: flex;
+  flex-direction: row;
+  margin: 13px;
+}
+.company-logo {
+  height: 45px;
+  width: 45px;
+  margin-right: 20px;
+  text-align: center;
+}
+.first-inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 35px;
+  margin-left: 5px;
+}
+.title {
+  font-family: 'Roboto';
+  font-size: 20px;
+  font-weight: 500;
+  color: #f1f5f9;
+  margin-bottom: 5px;
+}
+.star-container {
+  display: flex;
+  flex-direction: row;
+  margin: 5px;
+}
+.star {
+  height: 15px;
+  width: 15px;
+  margin-right: 10px;
+  margin-top: 13px;
+  color: #fbbf24;
+}
+.rating {
+  font-family: 'Roboto';
+  font-size: 13px;
+  color: #ffffff;
+  margin-bottom: 25px;
+}
+.second {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 0.5px solid #f1f5f9;
+}
+.second-inner {
+  display: flex;
+  flex-direction: row;
+}
+.item-container {
+  display: flex;
+  flex-direction: row;
+  margin-right: 25px;
+}
+.icon {
+  height: 18px;
+  width: 18px;
+  margin-right: 10px;
+  margin-top: 13px;
+  color: #cbd5e1;
+}
+.location {
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: #ffffff;
+}
+.package {
+  font-family: 'Roboto';
+  font-size: 20px;
+  font-weight: 550;
+  color: #ffffff;
+}
+.description {
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffffff;
+}
+.description1 {
+  font-family: 'Roboto';
+  font-size: 18px;
+
+  color: #ffffff;
+}
